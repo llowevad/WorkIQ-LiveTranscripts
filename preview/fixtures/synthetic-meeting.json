@@ -1,0 +1,40 @@
+{
+  "_comment": "Entirely fictional. Contoso, Aurora and every person below are made up. Times are UTC. IDs follow the examples in Microsoft's public documentation.",
+  "date": "2026-09-01",
+  "subscribedAt": "2026-09-01T10:13:10Z",
+  "meeting": {
+    "id": "AAMkSyntheticEvent0001",
+    "subject": "Aurora launch readiness sync",
+    "start": "2026-09-01T10:00:00Z",
+    "end": "2026-09-01T10:45:00Z",
+    "joinUrl": "https://teams.microsoft.com/meet/264556145032712?p=Em3VJ7sB",
+    "joinMeetingId": "264556145032712",
+    "passcode": "Em3VJ7sB"
+  },
+  "people": {
+    "Avery": "Product manager, organizer",
+    "Jordan": "Engineering lead",
+    "Sam": "Marketing lead",
+    "Riley": "Support lead, joins late"
+  },
+  "lines": [
+    { "time": "2026-09-01T10:08:12Z", "speaker": "Avery",  "phase": "earlier", "text": "Quick status on Aurora. Jordan, are we still on track for the September 18 launch?" },
+    { "time": "2026-09-01T10:08:25Z", "speaker": "Jordan", "phase": "earlier", "text": "Mostly. The payment integration slipped two days, but we can absorb that if QA starts Monday." },
+    { "time": "2026-09-01T10:08:41Z", "speaker": "Avery",  "phase": "earlier", "text": "Okay, so we keep September 18. Let’s call that decided." },
+    { "time": "2026-09-01T10:09:03Z", "speaker": "Sam",    "phase": "earlier", "text": "Marketing needs final screenshots from engineering by Wednesday for the launch post." },
+    { "time": "2026-09-01T10:09:15Z", "speaker": "Jordan", "phase": "earlier", "text": "I’ll send them Wednesday noon." },
+    { "time": "2026-09-01T10:10:02Z", "speaker": "Avery",  "phase": "earlier", "text": "One risk: the pricing page needs legal approval. Sam, can you chase that?" },
+    { "time": "2026-09-01T10:10:20Z", "speaker": "Sam",    "phase": "earlier", "text": "Yes, I’ll get an answer from legal by Thursday." },
+    { "time": "2026-09-01T10:11:05Z", "speaker": "Jordan", "phase": "earlier", "text": "We still need to decide if beta customers get early access to the mobile app." },
+    { "time": "2026-09-01T10:11:30Z", "speaker": "Avery",  "phase": "earlier", "text": "Let’s park that for Friday’s review." },
+    { "time": "2026-09-01T10:13:15Z", "speaker": "Avery",  "phase": "live", "lagSec": 24, "text": "Riley just joined, so quick recap for support: launch stays September 18." },
+    { "time": "2026-09-01T10:13:32Z", "speaker": "Riley",  "phase": "live", "lagSec": 21, "text": "Thanks. I need a feature list by next Tuesday so I can draft the support guide." },
+    { "time": "2026-09-01T10:13:51Z", "speaker": "Jordan", "phase": "live", "lagSec": 26, "text": "I’ll share the feature list by Tuesday." },
+    { "time": "2026-09-01T10:14:08Z", "speaker": "Avery",  "phase": "live", "lagSec": 23, "text": "Great. Riley, you own the support guide, due September 11." },
+    { "time": "2026-09-01T10:15:02Z", "speaker": "Sam",    "phase": "live", "lagSec": 22, "text": "On marketing: the launch post is drafted. I’ll send a preview to everyone Friday." },
+    { "time": "2026-09-01T10:15:30Z", "speaker": "Riley",  "phase": "live", "lagSec": 25, "text": "Can we also do a short customer FAQ? Support gets the same five questions every launch." },
+    { "time": "2026-09-01T10:15:48Z", "speaker": "Sam",    "phase": "live", "lagSec": 27, "text": "Good idea. I’ll draft the FAQ and send it to you to review by Friday." },
+    { "time": "2026-09-01T10:16:15Z", "speaker": "Avery",  "phase": "live", "lagSec": 24, "text": "Perfect. Let’s make that official: Sam drafts, Riley reviews, due Friday." },
+    { "time": "2026-09-01T10:16:40Z", "speaker": "Jordan", "phase": "live", "lagSec": 29, "text": "One more thing — I’m out Thursday afternoon, so ping me before then." }
+  ]
+}

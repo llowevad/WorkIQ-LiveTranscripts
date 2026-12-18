@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WIQ Live Meeting Transcripts</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <b class="brand">WIQ Live Meeting Transcripts</b>
+  <span class="spacer"></span>
+  <span class="user" id="user" title="Your signed-in account"><i></i><span id="user-name"></span></span>
+  <label class="switch"><input type="checkbox" id="dev-toggle"><span class="track"></span>Developer view</label>
+  <button class="link-btn" id="signout" type="button">Sign out</button>
+</header>
+
+<section class="hero" aria-labelledby="meeting-title">
+  <div>
+    <div class="kicker" id="hero-kicker">Live meeting</div>
+    <h1 id="meeting-title">No meeting selected</h1>
+    <p id="hero-sub">Pick the meeting you are in. Transcription must be running and you must have joined.</p>
+    <span class="pill" id="state-pill">Waiting</span>
+  </div>
+  <div class="stats" id="stats"></div>
+</section>
+
+<ol class="stepper" id="stepper" aria-label="Progress through the seven steps"></ol>
+<div class="alerts" id="alerts" role="region" aria-label="Messages"></div>
+<div class="alerts-pad"></div>
+
+<main class="layout" id="layout">
+  <div class="stack">
+    <section class="card" id="meeting-card" aria-labelledby="meeting-card-title"></section>
+    <section class="card usage" id="usage-card" aria-labelledby="usage-card-title"></section>
+  </div>
+  <section class="card" id="transcript-card" aria-labelledby="transcript-card-title"></section>
+  <div class="splitter" id="splitter" role="separator" aria-orientation="vertical" aria-label="Width of the transcript and the notes" aria-controls="transcript-card notes-card" aria-valuemin="20" aria-valuemax="80" aria-valuenow="55" tabindex="0" title="Drag to resize · arrow keys too · double-click to reset"><span class="grip" aria-hidden="true"></span></div>
+  <section class="card notes" id="notes-card" aria-labelledby="notes-card-title"></section>
+</main>
+
+<section class="dev" id="developer" hidden aria-label="Developer view"></section>
+
+<footer class="foot">Preview API — payloads may change · transcripts are held in server memory only while you capture</footer>
+
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

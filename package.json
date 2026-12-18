@@ -1,0 +1,17 @@
+{
+  "name": "wiq-live-meeting-transcripts-sample",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Work IQ real-time transcripts: a runnable preview with synthetic data, and the sample code that talks to Work IQ.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "preview": "node preview/preview.mjs"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-session": "^1.19.0"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "_comment": "Canned answers the fake Work IQ `ask` tool returns as the synthetic meeting progresses. Pick the last stage whose minLines is <= the number of transcript lines the app has sent to `ask` so far.",
+  "stages": [
+    {
+      "minLines": 0,
+      "notes": { "catchUp": "", "summary": [], "decisions": [], "actionItems": [], "openQuestions": [] }
+    },
+    {
+      "minLines": 4,
+      "notes": {
+        "catchUp": "The launch stays September 18. Riley needs a feature list from Jordan by next Tuesday so she can draft the support guide, which she owns (due September 11).",
+        "summary": [
+          "Launch stays September 18.",
+          "Riley needs the feature list by next Tuesday to draft the support guide."
+        ],
+        "decisions": ["Keep the September 18 launch date."],
+        "actionItems": [
+          { "owner": "Jordan", "task": "Share the feature list with Riley", "due": "2026-09-08 (Tue)" },
+          { "owner": "Riley", "task": "Draft the support troubleshooting guide", "due": "2026-09-11 (Fri)" }
+        ],
+        "openQuestions": []
+      }
+    },
+    {
+      "minLines": 9,
+      "notes": {
+        "catchUp": "Launch stays September 18 even though the payment integration slipped two days; QA starts Monday. Marketing needs screenshots by Wednesday, and legal approval for the pricing page is the main risk. Beta early access is parked for Friday.",
+        "summary": [
+          "Payment integration slipped two days; QA starts Monday and the launch date holds.",
+          "Marketing needs final screenshots on Wednesday for the launch post.",
+          "Pricing page still needs legal approval — the main risk."
+        ],
+        "decisions": ["Keep the September 18 launch date."],
+        "actionItems": [
+          { "owner": "Jordan", "task": "Send final screenshots to Sam", "due": "2026-09-02 (Wed), noon" },
+          { "owner": "Sam", "task": "Get legal’s answer on the pricing page", "due": "2026-09-03 (Thu)" }
+        ],
+        "openQuestions": ["Should beta customers get early access to the mobile app? (parked for Friday’s review)"]
+      }
+    },
+    {
+      "minLines": 13,
+      "notes": {
+        "catchUp": "Launch stays September 18 even though the payment integration slipped two days; QA starts Monday. Marketing needs screenshots by Wednesday, and legal approval for the pricing page is the main risk. Beta early access is parked for Friday.",
+        "summary": [
+          "Payment integration slipped two days; QA starts Monday and the launch date holds.",
+          "Marketing needs final screenshots on Wednesday for the launch post.",
+          "Pricing page still needs legal approval — the main risk."
+        ],
+        "decisions": ["Keep the September 18 launch date."],
+        "actionItems": [
+          { "owner": "Jordan", "task": "Send final screenshots to Sam", "due": "2026-09-02 (Wed), noon" },
+          { "owner": "Sam", "task": "Get legal’s answer on the pricing page", "due": "2026-09-03 (Thu)" },
+          { "owner": "Jordan", "task": "Share the feature list with Riley", "due": "2026-09-08 (Tue)" },
+          { "owner": "Riley", "task": "Draft the support troubleshooting guide", "due": "2026-09-11 (Fri)" }
+        ],
+        "openQuestions": ["Should beta customers get early access to the mobile app? (parked for Friday’s review)"]
+      }
+    },
+    {
+      "minLines": 18,
+      "notes": {
+        "catchUp": "Launch stays September 18 even though the payment integration slipped two days; QA starts Monday. Marketing needs screenshots by Wednesday, and legal approval for the pricing page is the main risk. Beta early access is parked for Friday.",
+        "summary": [
+          "Payment integration slipped two days; QA starts Monday and the launch date holds.",
+          "Marketing needs final screenshots on Wednesday for the launch post.",
+          "Pricing page still needs legal approval — the main risk."
+        ],
+        "decisions": [
+          "Keep the September 18 launch date.",
+          "Add a customer FAQ to the launch plan: Sam drafts, Riley reviews, due Fri Sep 4."
+        ],
+        "actionItems": [
+          { "owner": "Jordan", "task": "Send final screenshots to Sam", "due": "2026-09-02 (Wed), noon" },
+          { "owner": "Sam", "task": "Get legal’s answer on the pricing page", "due": "2026-09-03 (Thu)" },
+          { "owner": "Jordan", "task": "Share the feature list with Riley", "due": "2026-09-08 (Tue)" },
+          { "owner": "Riley", "task": "Draft the support troubleshooting guide", "due": "2026-09-11 (Fri)" },
+          { "owner": "Sam", "task": "Draft the customer FAQ", "due": "2026-09-04 (Fri)" },
+          { "owner": "Riley", "task": "Review the customer FAQ draft", "due": "2026-09-04 (Fri)" }
+        ],
+        "openQuestions": [
+          "Should beta customers get early access to the mobile app? (parked for Friday’s review)",
+          "Who covers engineering questions on Thursday afternoon while Jordan is out?"
+        ]
+      }
+    }
+  ]
+}
